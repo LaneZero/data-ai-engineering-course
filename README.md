@@ -2,22 +2,22 @@
 
 <img src="assets/images/Databurst-Logo-01.jpg" alt="DataBurst | نشان مجموعه جزوه‌های مهندسی داده و هوش مصنوعی" width="620" />
 
-# جزوه فارسی مهندسی داده و  هوش مصنوعی
+# جزوه فارسی مهندسی داده و مهندسی هوش مصنوعی
 
 **Data Engineering & AI Engineering | Persian Study Notes**
 
 جزوه‌های آموزشی مستقل، مثال‌های کاربردی و منابع تکمیلی دوره رایگان
 
-[![Notes Version](https://img.shields.io/badge/Notes-v1.1.0-2563eb?style=for-the-badge&logo=readme&logoColor=white)](sessions/11-oltp-olap-storage.md)
-![Last Updated](https://img.shields.io/badge/Updated-2026--11--22-0f766e?style=for-the-badge&logo=github&logoColor=white)
+[![Notes Version](https://img.shields.io/badge/Notes-v1.2.0-2563eb?style=for-the-badge&logo=readme&logoColor=white)](sessions/12-analytical-data-architectures.md)
+![Last Updated](https://img.shields.io/badge/Updated-2026--11--25-0f766e?style=for-the-badge&logo=github&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-Persian-64748b?style=for-the-badge)
-![Sessions](https://img.shields.io/badge/Sessions-11%20Published-15803d?style=for-the-badge&logo=bookstack&logoColor=white)
+![Sessions](https://img.shields.io/badge/Sessions-12%20Published-15803d?style=for-the-badge&logo=bookstack&logoColor=white)
 
-[**📖 جلسه اول**](sessions/01-introduction.md) · [**📘 جلسه دوم**](sessions/02-data-driven-decisions.md) · [**📗 جلسه سوم**](sessions/03-git-linux-network-fundamentals.md) · [**📙 جلسه چهارم**](sessions/04-network-docker-database.md) · [**📓 جلسه پنجم**](sessions/05-data-engineering-dictionary.md) · [**📕 جلسه ششم**](sessions/06-review-troubleshooting-git-ssh-docker.md) · [**📔 جلسه هفتم**](sessions/07-sql-part-01.md) · [**📒 جلسه هشتم**](sessions/08-sql-part-02.md) · [**📄 جلسه نهم**](sessions/09-pandas-from-sql-to-dataframe.md) · [**📄 جلسه دهم**](sessions/10-airflow-workshop.md) · [**📄 جلسه یازدهم**](sessions/11-oltp-olap-storage.md) · [**📄 PDF جلسه یازدهم**](Files/Session011.pdf)
+[**📖 جلسه اول**](sessions/01-introduction.md) · [**📘 جلسه دوم**](sessions/02-data-driven-decisions.md) · [**📗 جلسه سوم**](sessions/03-git-linux-network-fundamentals.md) · [**📙 جلسه چهارم**](sessions/04-network-docker-database.md) · [**📓 جلسه پنجم**](sessions/05-data-engineering-dictionary.md) · [**📕 جلسه ششم**](sessions/06-review-troubleshooting-git-ssh-docker.md) · [**📔 جلسه هفتم**](sessions/07-sql-part-01.md) · [**📒 جلسه هشتم**](sessions/08-sql-part-02.md) · [**📄 جلسه نهم**](sessions/09-pandas-from-sql-to-dataframe.md) · [**📄 جلسه دهم**](sessions/10-airflow-workshop.md) · [**📄 جلسه یازدهم**](sessions/11-oltp-olap-storage.md) · [**📄 جلسه دوازدهم**](sessions/12-analytical-data-architectures.md) · [**📄 PDF جلسه دوازدهم**](Files/Session012.pdf)
 
 [**🌐 وب‌سایت دوره**](https://mostafaghadimi.github.io/data-course/) · [**💻 مخزن اصلی دوره**](https://github.com/mostafaghadimi/data-course)
 
-<sub>مستقل و غیررسمی | آخرین به‌روزرسانی نسخه جزوه‌ها: ۲۲ نوامبر ۲۰۲۶ | نسخه مجموعه جزوه‌ها: v1.1.0</sub>
+<sub>مستقل و غیررسمی | آخرین به‌روزرسانی نسخه جزوه‌ها: ۲۵ نوامبر ۲۰۲۶ | نسخه مجموعه جزوه‌ها: v1.2.0</sub>
 
 </div>
 
@@ -56,10 +56,11 @@
 | ۰۹ | آموزش Pandas؛ از SQL تا دیتافریم (سحر منصوری‌فر) | چهارشنبه ۱۳ آبان ۱۴۰۵، ساعت ۱۹ | [مطالعه جلسه نهم](sessions/09-pandas-from-sql-to-dataframe.md) | [دریافت PDF](Files/Session009.pdf) |
 | ۱۰ | کارگاه Airflow (رضا امینی) | جمعه ۱۵ آبان ۱۴۰۵ | [مطالعه جلسه دهم](sessions/10-airflow-workshop.md) | [دریافت PDF](Files/Session010.pdf) |
 | ۱۱ | انواع دیتابیس‌ها: OLTP در برابر OLAP؛ داده چطور ذخیره می‌شود؟ (محمدصادق زاهدی) | دوشنبه ۲۵ آبان ۱۴۰۵، ساعت ۲۰ | [مطالعه جلسه یازدهم](sessions/11-oltp-olap-storage.md) | [دریافت PDF](Files/Session011.pdf) |
+| ۱۲ | معماری داده‌های تحلیلی: دیتاورهاوس، دیتالیک و لیک‌هاوس (محمدصادق زاهدی) | یکشنبه ۱ آذر ۱۴۰۵، ساعت ۲۰ | [مطالعه جلسه دوازدهم](sessions/12-analytical-data-architectures.md) | [دریافت PDF](Files/Session012.pdf) |
 
-**آخرین جلسه تدوین‌شده:** جلسه ۱۱، انواع دیتابیس‌ها: OLTP در برابر OLAP، مدرس: محمدصادق زاهدی، دوشنبه ۲۵ آبان ۱۴۰۵، ساعت ۲۰.
+**آخرین جلسه تدوین‌شده:** جلسه ۱۲، معماری داده‌های تحلیلی: دیتاورهاوس، دیتالیک و لیک‌هاوس، مدرس: محمدصادق زاهدی، یکشنبه ۱ آذر ۱۴۰۵، ساعت ۲۰.
 
-**نسخه مجموعه جزوه‌ها:** `v1.1.0` (افزودن جزوه جلسه یازدهم).
+**نسخه مجموعه جزوه‌ها:** `v1.2.0` (افزودن جزوه جلسه دوازدهم).
 
 > لینک‌های PDF پس از بارگذاری فایل‌های متناظر در پوشه `Files` مخزن فعال می‌شوند. فهرست با انتشار جلسات بعدی گسترش می‌یابد.
 
@@ -165,6 +166,14 @@
 
 [مطالعه جزوه جلسه یازدهم](sessions/11-oltp-olap-storage.md) · [دریافت PDF جلسه یازدهم](Files/Session011.pdf)
 
+## جلسه دوازدهم در یک نگاه
+
+در جلسه دوازدهم، **محمدصادق زاهدی** سه الگوی اصلی معماری تحلیلی یعنی **Data Warehouse، Data Lake و Data Lakehouse** را با مثال داده‌های یک فروشگاه آنلاین مقایسه می‌کند. موضوعات شامل مدل‌سازی Fact/Dimension و Grain، مدیریت تاریخچه با SCD، Data Swamp، ساختار Catalog و Snapshot در Iceberg، تراکنش اتمیک، Time Travel و تفاوت Copy-on-Write با Merge-on-Read است. در پایان، معماری Medallion و معیارهای انتخاب راهکار متناسب با کسب‌وکار جمع‌بندی می‌شوند.
+
+**محدوده تدریس:** بحث مفهومی و معماری بوده و Demo اجرایی یا بنچمارک مستقل در Transcript ارائه نشده است. توضیحات نسخه‌محور با برچسب «تکمیل فنی» جدا شده‌اند.
+
+[مطالعه جزوه جلسه دوازدهم](sessions/12-analytical-data-architectures.md) · [دریافت PDF جلسه دوازدهم](Files/Session012.pdf)
+
 ## روش استفاده از جزوه‌ها
 
 ۱. از [جلسه اول](sessions/01-introduction.md) شروع کنید و مباحث را به ترتیب بخوانید.
@@ -196,7 +205,8 @@
 │   ├── 08-sql-part-02.md
 │   ├── 09-pandas-from-sql-to-dataframe.md
 │   ├── 10-airflow-workshop.md
-│   └── 11-oltp-olap-storage.md
+│   ├── 11-oltp-olap-storage.md
+│   └── 12-analytical-data-architectures.md
 ├── Files/
 │   ├── Session001.pdf
 │   ├── Session002.pdf
@@ -208,7 +218,8 @@
 │   ├── Session008.pdf
 │   ├── Session009.pdf
 │   ├── Session010.pdf
-│   └── Session011.pdf
+│   ├── Session011.pdf
+│   └── Session012.pdf
 └── assets/
     └── images/
         └── Databurst-Logo-01.jpg
