@@ -1,0 +1,20 @@
+services:
+  clickhouse:
+    image: clickhouse/clickhouse-server:25.8
+    restart: unless-stopped
+    environment:
+      # Supply credentials from a local .env file, never commit it.
+      CLICKHOUSE_USER: lab_user
+      CLICKHOUSE_PASSWORD: ${CLICKHOUSE_PASSWORD:?Set a strong local password in .env}
+      CLICKHOUSE_DEFAULT_ACCESS_MANAGEMENT: "1"
+    ports:
+      # Local-only binding; avoid exposing the lab server publicly.
+      - "127.0.0.1:8123:8123"
+      - "127.0.0.1:9000:9000"
+    volumes:
+      # Named volumes persist when the container is recreated.
+      - clickhouse_data:/var/lib/clickhouse
+      - clickhouse_logs:/var/log/clickhouse-server
+volumes:
+  clickhouse_data:
+  clickhouse_logs:
