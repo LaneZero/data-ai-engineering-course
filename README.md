@@ -2,22 +2,22 @@
 
 <img src="assets/images/Databurst-Logo-01.jpg" alt="DataBurst | نشان مجموعه جزوه‌های مهندسی داده و هوش مصنوعی" width="620" />
 
-# جزوه فارسی مهندسی داده و مهندسی هوش مصنوعی
+# جزوه فارسی مهندسی داده و هوش مصنوعی
 
 **Data Engineering & AI Engineering | Persian Study Notes**
 
 جزوه‌های آموزشی مستقل، مثال‌های کاربردی و منابع تکمیلی دوره رایگان
 
-[![Notes Version](https://img.shields.io/badge/Notes-v1.2.0-2563eb?style=for-the-badge&logo=readme&logoColor=white)](sessions/12-analytical-data-architectures.md)
-![Last Updated](https://img.shields.io/badge/Updated-2026--11--25-0f766e?style=for-the-badge&logo=github&logoColor=white)
+[![Notes Version](https://img.shields.io/badge/Notes-v1.3.0-2563eb?style=for-the-badge&logo=readme&logoColor=white)](sessions/13-clickhouse-practical.md)
+![Last Updated](https://img.shields.io/badge/Updated-2026--12--10-0f766e?style=for-the-badge&logo=github&logoColor=white)
 ![Language](https://img.shields.io/badge/Language-Persian-64748b?style=for-the-badge)
-![Sessions](https://img.shields.io/badge/Sessions-12%20Published-15803d?style=for-the-badge&logo=bookstack&logoColor=white)
+![Sessions](https://img.shields.io/badge/Sessions-13%20Published-15803d?style=for-the-badge&logo=bookstack&logoColor=white)
 
-[**📖 جلسه اول**](sessions/01-introduction.md) · [**📘 جلسه دوم**](sessions/02-data-driven-decisions.md) · [**📗 جلسه سوم**](sessions/03-git-linux-network-fundamentals.md) · [**📙 جلسه چهارم**](sessions/04-network-docker-database.md) · [**📓 جلسه پنجم**](sessions/05-data-engineering-dictionary.md) · [**📕 جلسه ششم**](sessions/06-review-troubleshooting-git-ssh-docker.md) · [**📔 جلسه هفتم**](sessions/07-sql-part-01.md) · [**📒 جلسه هشتم**](sessions/08-sql-part-02.md) · [**📄 جلسه نهم**](sessions/09-pandas-from-sql-to-dataframe.md) · [**📄 جلسه دهم**](sessions/10-airflow-workshop.md) · [**📄 جلسه یازدهم**](sessions/11-oltp-olap-storage.md) · [**📄 جلسه دوازدهم**](sessions/12-analytical-data-architectures.md) · [**📄 PDF جلسه دوازدهم**](Files/Session012.pdf)
+[**📖 جلسه اول**](sessions/01-introduction.md) · [**📘 جلسه دوم**](sessions/02-data-driven-decisions.md) · [**📗 جلسه سوم**](sessions/03-git-linux-network-fundamentals.md) · [**📙 جلسه چهارم**](sessions/04-network-docker-database.md) · [**📓 جلسه پنجم**](sessions/05-data-engineering-dictionary.md) · [**📕 جلسه ششم**](sessions/06-review-troubleshooting-git-ssh-docker.md) · [**📔 جلسه هفتم**](sessions/07-sql-part-01.md) · [**📒 جلسه هشتم**](sessions/08-sql-part-02.md) · [**📄 جلسه نهم**](sessions/09-pandas-from-sql-to-dataframe.md) · [**📄 جلسه دهم**](sessions/10-airflow-workshop.md) · [**📄 جلسه یازدهم**](sessions/11-oltp-olap-storage.md) · [**📄 جلسه دوازدهم**](sessions/12-analytical-data-architectures.md) · [**📄 جلسه سیزدهم**](sessions/13-clickhouse-practical.md) · [**📄 PDF جلسه سیزدهم**](Files/Session013.pdf)
 
 [**🌐 وب‌سایت دوره**](https://mostafaghadimi.github.io/data-course/) · [**💻 مخزن اصلی دوره**](https://github.com/mostafaghadimi/data-course)
 
-<sub>مستقل و غیررسمی | آخرین به‌روزرسانی نسخه جزوه‌ها: ۲۵ نوامبر ۲۰۲۶ | نسخه مجموعه جزوه‌ها: v1.2.0</sub>
+<sub>مستقل و غیررسمی | آخرین به‌روزرسانی نسخه جزوه‌ها: ۱۰ دسامبر ۲۰۲۶ | نسخه مجموعه جزوه‌ها: v1.3.0</sub>
 
 </div>
 
@@ -58,9 +58,11 @@
 | ۱۱ | انواع دیتابیس‌ها: OLTP در برابر OLAP؛ داده چطور ذخیره می‌شود؟ (محمدصادق زاهدی) | دوشنبه ۲۵ آبان ۱۴۰۵، ساعت ۲۰ | [مطالعه جلسه یازدهم](sessions/11-oltp-olap-storage.md) | [دریافت PDF](Files/Session011.pdf) |
 | ۱۲ | معماری داده‌های تحلیلی: دیتاورهاوس، دیتالیک و لیک‌هاوس (محمدصادق زاهدی) | یکشنبه ۱ آذر ۱۴۰۵، ساعت ۲۰ | [مطالعه جلسه دوازدهم](sessions/12-analytical-data-architectures.md) | [دریافت PDF](Files/Session012.pdf) |
 
-**آخرین جلسه تدوین‌شده:** جلسه ۱۲، معماری داده‌های تحلیلی: دیتاورهاوس، دیتالیک و لیک‌هاوس، مدرس: محمدصادق زاهدی، یکشنبه ۱ آذر ۱۴۰۵، ساعت ۲۰.
+| ۱۳ | ClickHouse به‌صورت عملی (مجتبی بنائی) | یکشنبه ۱۵ آذر ۱۴۰۵، ساعت ۲۰ | [مطالعه جلسه سیزدهم](sessions/13-clickhouse-practical.md) | [دریافت PDF](Files/Session013.pdf) |
 
-**نسخه مجموعه جزوه‌ها:** `v1.2.0` (افزودن جزوه جلسه دوازدهم).
+**آخرین جلسه تدوین‌شده:** جلسه ۱۳، ClickHouse به‌صورت عملی، مدرس: مجتبی بنائی، یکشنبه ۱۵ آذر ۱۴۰۵، ساعت ۲۰.
+
+**نسخه مجموعه جزوه‌ها:** `v1.3.0` (افزودن جزوه و آزمایشگاه جلسه سیزدهم).
 
 > لینک‌های PDF پس از بارگذاری فایل‌های متناظر در پوشه `Files` مخزن فعال می‌شوند. فهرست با انتشار جلسات بعدی گسترش می‌یابد.
 
@@ -170,9 +172,17 @@
 
 در جلسه دوازدهم، **محمدصادق زاهدی** سه الگوی اصلی معماری تحلیلی یعنی **Data Warehouse، Data Lake و Data Lakehouse** را با مثال داده‌های یک فروشگاه آنلاین مقایسه می‌کند. موضوعات شامل مدل‌سازی Fact/Dimension و Grain، مدیریت تاریخچه با SCD، Data Swamp، ساختار Catalog و Snapshot در Iceberg، تراکنش اتمیک، Time Travel و تفاوت Copy-on-Write با Merge-on-Read است. در پایان، معماری Medallion و معیارهای انتخاب راهکار متناسب با کسب‌وکار جمع‌بندی می‌شوند.
 
-**محدوده تدریس:** بحث مفهومی و معماری بوده و Demo اجرایی یا بنچمارک مستقل در جزوه ارائه نشده است. توضیحات نسخه‌محور با برچسب «تکمیل فنی» جدا شده‌اند.
+**محدوده تدریس:** بحث مفهومی و معماری بوده و Demo اجرایی یا بنچمارک مستقل در Transcript ارائه نشده است. توضیحات نسخه‌محور با برچسب «تکمیل فنی» جدا شده‌اند.
 
 [مطالعه جزوه جلسه دوازدهم](sessions/12-analytical-data-architectures.md) · [دریافت PDF جلسه دوازدهم](Files/Session012.pdf)
+
+## جلسه سیزدهم در یک نگاه
+
+در این جلسه، **مجتبی بنائی** ابتدا تفاوت OLTP و OLAP، ذخیره‌سازی ستونی و معماری ClickHouse را مرور می‌کند. سپس با معرفی MergeTree، پارتیشن‌بندی، کلید مرتب‌سازی و ایندکس پراکنده به سراغ تفاوت موتورهای `SummingMergeTree` و `ReplacingMergeTree` می‌رود. بخش عملی شامل راه‌اندازی ClickHouse با Docker، اتصال از DBeaver، ساخت جدول، درج داده و ساخت Materialized View برای محاسبه آمار ماهانه است.
+
+**محدوده تدریس:** اتصال ClickHouse به Kafka به جلسه بعد موکول شد. فایل‌های پوشه `lab/session13` نمونه‌های بازسازی‌شده آموزشی‌اند، نه فایل اصلی مدرس.
+
+[مطالعه جزوه جلسه سیزدهم](sessions/13-clickhouse-practical.md) · [دریافت PDF](Files/Session013.pdf)
 
 ## روش استفاده از جزوه‌ها
 
@@ -206,7 +216,8 @@
 │   ├── 09-pandas-from-sql-to-dataframe.md
 │   ├── 10-airflow-workshop.md
 │   ├── 11-oltp-olap-storage.md
-│   └── 12-analytical-data-architectures.md
+│   ├── 12-analytical-data-architectures.md
+│   └── 13-clickhouse-practical.md
 ├── Files/
 │   ├── Session001.pdf
 │   ├── Session002.pdf
@@ -219,7 +230,15 @@
 │   ├── Session009.pdf
 │   ├── Session010.pdf
 │   ├── Session011.pdf
-│   └── Session012.pdf
+│   ├── Session012.pdf
+│   └── Session013.pdf
+├── lab/
+│   └── session13/
+│       ├── compose.yaml
+│       ├── .env.example
+│       ├── .gitignore
+│       ├── 01-clickhouse-workshop.sql
+│       └── README.md
 └── assets/
     └── images/
         └── Databurst-Logo-01.jpg
@@ -227,7 +246,7 @@
 
 <div dir="rtl" align="right">
 
-پوشه `sessions` مخصوص نسخه‌های Markdown، پوشه `Files` مخصوص PDF جلسات، و پوشه `assets` برای تصاویر و نمودارها است. لوگوی بالای صفحه از مسیر `assets/images/Databurst-Logo-01.jpg` خوانده می‌شود. نشان‌های بالای صفحه به‌صورت دستی تنظیم شده‌اند و با انتشار هر جلسه، نسخه، تاریخ و تعداد جلسات به‌روزرسانی می‌شوند.
+پوشه `sessions` مخصوص نسخه‌های Markdown، پوشه `Files` مخصوص PDF جلسات، پوشه `lab/session13` مخصوص نمونه‌های عملی Docker و SQL، و پوشه `assets` برای تصاویر و نمودارها است. لوگوی بالای صفحه از مسیر `assets/images/Databurst-Logo-01.jpg` خوانده می‌شود. نشان‌های بالای صفحه به‌صورت دستی تنظیم شده‌اند و با انتشار هر جلسه، نسخه، تاریخ و تعداد جلسات به‌روزرسانی می‌شوند.
 
 ## مشارکت و گزارش خطا
 
